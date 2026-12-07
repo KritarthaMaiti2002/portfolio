@@ -1,0 +1,2 @@
+Portfolio V3
+Open index.html locally. To publish, upload the contents of this folder to a separate portfolio repository on GitHub, then enable Pages from the main branch root. Do not upload to Fin n Fillet. Public CV excludes phone, email and street address pending confirmation; contact via LinkedIn. Certifications omitted pending recovery. Review all statements and dates before publishing. Real project screenshots are not included.
